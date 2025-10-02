@@ -1,9 +1,51 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36301.6 d17.14
+VisualStudioVersion = 17.14.36301.6
 MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Delab.Backend", "Delab.Backend\Delab.Backend.csproj", "{E767CEEE-79FF-4CF1-AFA0-D0A0F1188458}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Delab.Frontend", "Delab.Frontend\Delab.Frontend.csproj", "{1291DECC-D0A4-4ED0-B1A4-C37F0066509C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Delab.AccesData", "Delab.AccesData\Delab.AccesData.csproj", "{1DB24E02-79C3-493E-B7BD-C643ED5813B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Delab.AccessService", "Delab.AccessService\Delab.AccessService.csproj", "{04CAF087-E991-4066-AF60-4B9A30406F32}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Delab.Helpers", "Delab.Helpers\Delab.Helpers.csproj", "{ABD4A80C-5D3B-4859-8BA3-4CDB91A5525B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Delab.Shared", "Delab.Shared\Delab.Shared.csproj", "{144C5864-9F3E-4A14-8CA4-A888C373C75B}"
+EndProject
 Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E767CEEE-79FF-4CF1-AFA0-D0A0F1188458}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E767CEEE-79FF-4CF1-AFA0-D0A0F1188458}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E767CEEE-79FF-4CF1-AFA0-D0A0F1188458}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E767CEEE-79FF-4CF1-AFA0-D0A0F1188458}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1291DECC-D0A4-4ED0-B1A4-C37F0066509C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1291DECC-D0A4-4ED0-B1A4-C37F0066509C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1291DECC-D0A4-4ED0-B1A4-C37F0066509C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1291DECC-D0A4-4ED0-B1A4-C37F0066509C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1DB24E02-79C3-493E-B7BD-C643ED5813B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DB24E02-79C3-493E-B7BD-C643ED5813B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DB24E02-79C3-493E-B7BD-C643ED5813B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DB24E02-79C3-493E-B7BD-C643ED5813B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04CAF087-E991-4066-AF60-4B9A30406F32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04CAF087-E991-4066-AF60-4B9A30406F32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04CAF087-E991-4066-AF60-4B9A30406F32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04CAF087-E991-4066-AF60-4B9A30406F32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ABD4A80C-5D3B-4859-8BA3-4CDB91A5525B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABD4A80C-5D3B-4859-8BA3-4CDB91A5525B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABD4A80C-5D3B-4859-8BA3-4CDB91A5525B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABD4A80C-5D3B-4859-8BA3-4CDB91A5525B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{144C5864-9F3E-4A14-8CA4-A888C373C75B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{144C5864-9F3E-4A14-8CA4-A888C373C75B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{144C5864-9F3E-4A14-8CA4-A888C373C75B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{144C5864-9F3E-4A14-8CA4-A888C373C75B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
